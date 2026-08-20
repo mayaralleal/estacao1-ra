@@ -1,0 +1,11 @@
+ESTAÇÃO 1 — TESTE CPU EM REALIDADE AUMENTADA
+
+1. Este ZIP foi corrigido para que index.html fique na RAIZ do site.
+2. Publique o conteúdo deste ZIP no Netlify Drop.
+3. Abra a URL HTTPS gerada no celular e permita a câmera.
+4. Para testar, use o marcador oficial do MindAR:
+https://hiukim.github.io/mind-ar-js-doc/examples/basic/
+
+Na página acima, procure a imagem de teste (card) e mostre essa imagem impressa ou em outra tela para a câmera.
+
+Quando a imagem for reconhecida, o modelo 3D da CPU deverá aparecer sobre ela.
